@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bootstrap demo</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr"
+      crossorigin="anonymous"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lora:wght@700&family=Poppins:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav
+      id="home"
+      class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm"
+    >
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">Stella Hotel</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html#home">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="index.html#about">Tentang Kami</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="index.html#rooms">Kamar</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="index.html#facilities">Fasilitas</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="index.html#booking">Booking</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="index.html#contact">Kontak</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <!-- Carousel -->
+    <div class="carousel slide" data-bs-ride="carousel">
+      <!-- Indicators -->
+      <div class="carousel-indicators">
+        <button
+          type="button"
+          data-bs-target="#stellaCarousel"
+          data-bs-slide-to="0"
+          class="active"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#stellaCarousel"
+          data-bs-slide-to="1"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#stellaCarousel"
+          data-bs-slide-to="2"
+        ></button>
+      </div>
+
+      <!-- Slides -->
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img
+            src="img/Hotel.jpg"
+            class="d-block w-100"
+            alt="Stella Hotel"
+            style="height: 90vh; object-fit: cover"
+          />
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Selamat Datang di Stella Hotel</h5>
+            <p>Shining Moments, Lasting Memories</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img
+            src="img/Kamar.jpg"
+            class="d-block w-100"
+            alt="Kamar Mewah"
+            style="height: 90vh; object-fit: cover"
+          />
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Kamar Mewah</h5>
+            <p>Tempat istirahat terbaik untuk Anda</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img
+            src="img/Fasilitas.jpg"
+            class="d-block w-100"
+            alt="Kolam Renang"
+            style="height: 90vh; object-fit: cover"
+          />
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Fasilitas Lengkap</h5>
+            <p>Kolam renang, spa, dan banyak lagi</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Controls -->
+      <button
+        class="carousel-control-prev"
+        type="button"
+        data-bs-target="#stellaCarousel"
+        data-bs-slide="prev"
+      >
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button
+        class="carousel-control-next"
+        type="button"
+        data-bs-target="#stellaCarousel"
+        data-bs-slide="next"
+      >
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+    <!-- Tentang Kami -->
+    <!-- ===== ABOUT SECTION ===== -->
+    <section
+      id="about"
+      class="py-5"
+      style="background-color: var(--secondary-color)"
+    >
+      <div class="container">
+        <div class="row align-items-center">
+          <!-- Gambar -->
+          <div class="col-md-6 mb-4 mb-md-0">
+            <img
+              src="img/Lobi.jpg"
+              alt="Tentang Stella Hotel"
+              class="img-fluid rounded shadow"
+            />
+          </div>
+          <!-- Teks -->
+          <div class="col-md-6">
+            <h2 class="mb-4" style="color: var(--primary-color)">
+              Tentang Stella Hotel
+            </h2>
+            <p style="color: var(--text-color)">
+              Stella Hotel adalah destinasi penginapan mewah yang memadukan
+              kenyamanan modern dengan sentuhan elegan. Terletak di lokasi
+              strategis, kami menawarkan pelayanan terbaik, fasilitas lengkap,
+              dan suasana hangat untuk setiap tamu yang menginap.
+            </p>
+            <p style="color: var(--text-color)">
+              Nikmati pengalaman menginap yang tak terlupakan dengan pemandangan
+              menakjubkan, restoran berkelas, dan kenyamanan kamar yang
+              dirancang untuk memanjakan Anda.
+            </p>
+            <a
+              href="#booking"
+              class="btn btn-lg"
+              style="background-color: var(--accent-color); color: #fff"
+              >Pesan Sekarang</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Kamar -->
+
+    <section id="rooms" class="py-5" style="background-color: #f7f7f7">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 style="color: var(--primary-color)">Kamar & Suite</h2>
+          <p style="color: var(--text-color)">
+            Pilih tipe kamar sesuai kebutuhan dan nikmati kenyamanan terbaik.
+          </p>
+        </div>
+        <div class="row g-4">
+          <!-- Room 1 -->
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+              <img
+                src="img/Deluxe.jpg"
+                class="card-img-top"
+                alt="Deluxe Room"
+              />
+              <div class="card-body">
+                <h5 class="card-title" style="color: var(--primary-color)">
+                  Deluxe Room
+                </h5>
+                <p class="card-text">
+                  Kamar luas dengan pemandangan kota dan fasilitas premium.
+                </p>
+                <p class="fw-bold" style="color: var(--accent-color)">
+                  Rp 850.000 / malam
+                </p>
+                <a
+                  href="#booking"
+                  class="btn"
+                  style="background-color: var(--accent-color); color: white"
+                  >Pesan Sekarang</a
+                >
+              </div>
+            </div>
+          </div>
+          <!-- Room 2 -->
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+              <img
+                src="img/Executive.jpg"
+                class="card-img-top"
+                alt="Executive Room"
+              />
+              <div class="card-body">
+                <h5 class="card-title" style="color: var(--primary-color)">
+                  Executive Suite
+                </h5>
+                <p class="card-text">
+                  Suite mewah dengan ruang tamu pribadi dan layanan butler.
+                </p>
+                <p class="fw-bold" style="color: var(--accent-color)">
+                  Rp 1.500.000 / malam
+                </p>
+                <a
+                  href="#booking"
+                  class="btn"
+                  style="background-color: var(--accent-color); color: white"
+                  >Pesan Sekarang</a
+                >
+              </div>
+            </div>
+          </div>
+          <!-- Room 3 -->
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+              <img
+                src="img/Family.jpg"
+                class="card-img-top"
+                alt="Family Room"
+              />
+              <div class="card-body">
+                <h5 class="card-title" style="color: var(--primary-color)">
+                  Family Room
+                </h5>
+                <p class="card-text">
+                  Kamar besar untuk keluarga, dengan dua tempat tidur queen dan
+                  area bermain anak.
+                </p>
+                <p class="fw-bold" style="color: var(--accent-color)">
+                  Rp 1.200.000 / malam
+                </p>
+                <a
+                  href="#booking"
+                  class="btn"
+                  style="background-color: var(--accent-color); color: white"
+                  >Pesan Sekarang</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Fasiitas -->
+
+    <section
+      id="facilities"
+      class="py-5"
+      style="background-color: var(--secondary-color)"
+    >
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 style="color: var(--primary-color)">Fasilitas Kami</h2>
+          <p style="color: var(--text-color)">
+            Nikmati berbagai fasilitas mewah selama menginap di Stella Hotel.
+          </p>
+        </div>
+        <div class="row g-4 text-center">
+          <!-- Fasilitas 1 -->
+          <div class="col-md-4">
+            <img
+              src="img/Pool.jpg"
+              alt="Kolam Renang"
+              class="img-fluid rounded mb-3 shadow-sm facility-img"
+            />
+            <h5 style="color: var(--primary-color)">Kolam Renang Infinity</h5>
+            <p style="color: var(--text-color)">
+              Berenang sambil menikmati pemandangan indah kota.
+            </p>
+          </div>
+          <!-- Fasilitas 2 -->
+          <div class="col-md-4">
+            <img
+              src="img/Spa.jpg"
+              alt="Spa & Wellness"
+              class="img-fluid rounded mb-3 shadow-sm facility-img"
+            />
+            <h5 style="color: var(--primary-color)">Spa & Wellness</h5>
+            <p style="color: var(--text-color)">
+              Relaksasi dan perawatan tubuh dengan terapis profesional.
+            </p>
+          </div>
+          <!-- Fasilitas 3 -->
+          <div class="col-md-4">
+            <img
+              src="img/Restaurant.jpg"
+              alt="Restoran"
+              class="img-fluid rounded mb-3 shadow-sm facility-img"
+            />
+            <h5 style="color: var(--primary-color)">Restoran Bintang Lima</h5>
+            <p style="color: var(--text-color)">
+              Hidangan lezat dari chef berkelas internasional.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ===== BOOKING SECTION ===== -->
+    <section id="booking" class="py-5">
+      <!-- Banner dengan gambar + overlay + CTA -->
+      <div class="booking-banner text-center text-white">
+        <div class="banner-content">
+          <h2>Pesan Sekarang & Nikmati Diskon 20%</h2>
+          <p>
+            Booking langsung di website kami, dapatkan kamar favoritmu dengan
+            harga terbaik!
+          </p>
+          <!-- Tombol buka modal -->
+          <button
+            type="button"
+            class="btn btn-lg"
+            data-bs-toggle="modal"
+            data-bs-target="#bookingModal"
+          >
+            Booking Sekarang
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Modal Form Booking ===== -->
+    <div
+      class="modal fade"
+      id="bookingModal"
+      tabindex="-1"
+      aria-labelledby="bookingModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="bookingModalLabel">
+              Form Booking Stella Hotel
+            </h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <form action="booking.php" method="post" id="bookingForm">
+              <div class="mb-3">
+                <label for="nama" class="form-label">Nama Lengkap</label>
+                <input
+                  type="text"
+                  class="form-control"
+                  id="nama"
+                  name="nama"
+                  required
+                />
+              </div>
+
+              <div class="mb-3">
+                <label for="email" class="form-label">Email</label>
+                <input
+                  type="email"
+                  class="form-control"
+                  id="email"
+                  name="email"
+                  required
+                />
+              </div>
+
+              <div class="mb-3">
+                <label for="telepon" class="form-label">Telepon</label>
+                <input
+                  type="tel"
+                  class="form-control"
+                  id="telepon"
+                  name="telepon"
+                  required
+                />
+              </div>
+
+              <div class="row mb-3">
+                <div class="col">
+                  <label for="checkin" class="form-label">Check-in</label>
+                  <input
+                    type="date"
+                    class="form-control"
+                    id="checkin"
+                    name="checkin"
+                    required
+                  />
+                </div>
+                <div class="col">
+                  <label for="checkout" class="form-label">Check-out</label>
+                  <input
+                    type="date"
+                    class="form-control"
+                    id="checkout"
+                    name="checkout"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="mb-3">
+                <label for="tipe_kamar" class="form-label">Tipe Kamar</label>
+                <select
+                  class="form-select"
+                  id="tipe_kamar"
+                  name="tipe_kamar"
+                  required
+                >
+                  <option value="">-- Pilih Kamar --</option>
+                  <option value="Deluxe" data-harga="850000">
+                    Deluxe Room - Rp 850.000 / malam
+                  </option>
+                  <option value="Suite" data-harga="1500000">
+                    Executive Suite - Rp 1.500.000 / malam
+                  </option>
+                  <option value="Family" data-harga="1200000">
+                    Family Room - Rp 1.200.000 / malam
+                  </option>
+                </select>
+              </div>
+
+              <div class="mb-3">
+                <label for="metode_pembayaran" class="form-label"
+                  >Metode Pembayaran</label
+                >
+                <select
+                  class="form-select"
+                  id="metode_pembayaran"
+                  name="metode_pembayaran"
+                  required
+                >
+                  <option value="">-- Pilih Metode --</option>
+                  <option value="BCA">Bank BCA</option>
+                  <option value="Mandiri">Bank Mandiri</option>
+                  <option value="OVO">E-Wallet OVO</option>
+                </select>
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label">Jumlah Malam:</label>
+                <input
+                  type="text"
+                  class="form-control"
+                  id="jumlah_malam_display"
+                  readonly
+                />
+                <input type="hidden" name="jumlah_malam" id="jumlah_malam" />
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label">Total Harga:</label>
+                <input
+                  type="text"
+                  class="form-control"
+                  id="total_harga_display"
+                  readonly
+                />
+                <input type="hidden" name="total_harga" id="total_harga" />
+              </div>
+
+              <button type="submit" class="btn btn-primary w-100">
+                Pesan Sekarang
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal Upload Bukti -->
+    <div
+      class="modal fade"
+      id="uploadModal"
+      tabindex="-1"
+      aria-labelledby="uploadModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="uploadModalLabel">
+              Upload Bukti Pembayaran
+            </h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <div class="info-user">
+              <p>Nama: <span id="info_nama"></span></p>
+              <p>Email: <span id="info_email"></span></p>
+              <p>Telepon: <span id="info_telepon"></span></p>
+              <p>Total Harga: <span id="info_total_harga"></span></p>
+              <p>Rekening: <span id="info_rekening"></span></p>
+            </div>
+
+            <div id="uploadFormContainer">
+              <form id="uploadForm" enctype="multipart/form-data">
+                <input type="hidden" name="booking_email" id="booking_email" />
+                <div class="mb-3">
+                  <label for="bukti" class="form-label">Bukti Pembayaran</label>
+                  <input
+                    type="file"
+                    class="form-control"
+                    name="bukti"
+                    id="bukti"
+                    required
+                  />
+                </div>
+                <button type="submit" class="btn btn-primary w-100">
+                  Upload
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== Modal Terima Kasih ===== -->
+    <div class="modal fade" id="thanksModal" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content text-center p-3">
+          <h5>Terima kasih!</h5>
+
+          <p>Selamat Beristirahat Pembayaran Anda Telah Diterima.</p>
+
+          <button
+            id="thanksOkBtn"
+            type="button"
+            class="btn btn-success"
+            data-bs-dismiss="modal"
+          >
+            OK
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <footer id="contact" class="py-5">
+      <div class="container">
+        <div class="row text-white align-items-center">
+          <!-- Logo & Deskripsi -->
+          <div class="col-md-4 mb-4 mb-md-0">
+            <h4 style="color: #d4af37; font-family: 'Lora', serif">
+              Stella Hotel
+            </h4>
+            <p style="color: #fff; font-family: 'Poppins', sans-serif">
+              Shining Moments, Lasting Memories.
+            </p>
+          </div>
+
+          <!-- Mini Navbar -->
+          <div class="col-md-4 mb-4 mb-md-0">
+            <ul class="footer-nav list-unstyled">
+              <li><a href="#home">Home</a></li>
+              <li><a href="#about">Tentang Kami</a></li>
+              <li><a href="#rooms">Kamar</a></li>
+              <li><a href="#facilities">Fasilitas</a></li>
+              <li><a href="#booking">Booking</a></li>
+            </ul>
+          </div>
+
+          <!-- Kontak & Sosial Media / Travel Booking -->
+          <div class="col-md-4 text-md-end">
+            <h5 style="color: #d4af37; font-family: 'Lora', serif">
+              Kontak & Ikuti Kami
+            </h5>
+            <p style="color: #fff; margin-bottom: 0.5rem">
+              Alamat: Jl. Bali No.123, Kota Bali
+            </p>
+            <p style="color: #fff; margin-bottom: 0.5rem">
+              Telepon: +62 812 3456 7890
+            </p>
+
+            <!-- Ikon Sosial Media -->
+            <div
+              class="d-flex justify-content-md-end justify-content-start align-items-center mt-2"
+            >
+              <a href="#" target="_blank" class="footer-icon me-2">
+                <img src="img/instagram.png" alt="Instagram" />
+              </a>
+
+              <a href="#" target="_blank" class="footer-icon me-2">
+                <img src="img/Agoda.png" alt="Agoda" />
+              </a>
+              <a href="#" target="_blank" class="footer-icon me-2">
+                <img src="img/Traveloka.png" alt="Traveloka" />
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <hr
+          style="border-top: 1px solid rgba(255, 255, 255, 0.2); margin: 20px 0"
+        />
+
+        <div class="text-center text-white">
+          &copy; 2025 Stella Hotel. All Rights Reserved.
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        // ===== HITUNG HARGA =====
+        const checkin = document.getElementById("checkin");
+        const checkout = document.getElementById("checkout");
+        const tipeKamar = document.getElementById("tipe_kamar");
+        const jumlahMalamInput = document.getElementById("jumlah_malam");
+        const jumlahMalamDisplay = document.getElementById(
+          "jumlah_malam_display"
+        );
+        const totalHargaInput = document.getElementById("total_harga");
+        const totalHargaDisplay = document.getElementById(
+          "total_harga_display"
+        );
+
+        function hitungHarga() {
+          const checkinDate = new Date(checkin.value);
+          const checkoutDate = new Date(checkout.value);
+          const hargaPerMalam = parseInt(
+            tipeKamar.selectedOptions[0]?.dataset.harga || 0
+          );
+
+          if (checkinDate && checkoutDate && checkoutDate > checkinDate) {
+            const diffTime = Math.abs(checkoutDate - checkinDate);
+            const diffDays = Math.ceil(diffTime / (1000 * 60 * 60 * 24));
+            jumlahMalamInput.value = diffDays;
+            jumlahMalamDisplay.value = diffDays;
+            totalHargaInput.value = diffDays * hargaPerMalam;
+            totalHargaDisplay.value =
+              "Rp " + (diffDays * hargaPerMalam).toLocaleString();
+          } else {
+            jumlahMalamInput.value = "";
+            jumlahMalamDisplay.value = "";
+            totalHargaInput.value = "";
+            totalHargaDisplay.value = "";
+          }
+        }
+
+        checkin.addEventListener("change", hitungHarga);
+        checkout.addEventListener("change", hitungHarga);
+        tipeKamar.addEventListener("change", hitungHarga);
+
+        // ===== SUBMIT BOOKING =====
+        const bookingForm = document.getElementById("bookingForm");
+        const uploadModal = new bootstrap.Modal(
+          document.getElementById("uploadModal")
+        );
+        const thanksModal = new bootstrap.Modal(
+          document.getElementById("thanksModal")
+        );
+        const bookingEmailInput = document.getElementById("booking_email");
+
+        bookingForm.addEventListener("submit", function (e) {
+          e.preventDefault();
+          const formData = new FormData(bookingForm);
+
+          fetch("booking.php", {
+            method: "POST",
+            body: formData,
+          })
+            .then((res) => res.json())
+            .then((data) => {
+              if (data.success) {
+                // isi email untuk upload bukti
+                bookingEmailInput.value = formData.get("email");
+
+                // isi info modal upload
+                document.getElementById("info_nama").innerText =
+                  formData.get("nama");
+                document.getElementById("info_email").innerText =
+                  formData.get("email");
+                document.getElementById("info_telepon").innerText =
+                  formData.get("telepon");
+                document.getElementById("info_total_harga").innerText =
+                  "Rp " +
+                  parseInt(formData.get("total_harga")).toLocaleString();
+
+                // nomor rekening berdasarkan metode pembayaran
+                let metode = formData.get("metode_pembayaran");
+                let rekening = "";
+                if (metode === "BCA") rekening = "123-456-789 a/n Stella Hotel";
+                else if (metode === "Mandiri")
+                  rekening = "987-654-321 a/n Stella Hotel";
+                else if (metode === "OVO")
+                  rekening = "0812-3456-7890 a/n Stella Hotel";
+                document.getElementById("info_rekening").innerText = rekening;
+
+                // ---- tutup modal booking ----
+                const bookingModalEl = document.getElementById("bookingModal");
+                const bookingModal =
+                  bootstrap.Modal.getInstance(bookingModalEl);
+                bookingModal.hide();
+
+                // ---- tampilkan modal upload ----
+                uploadModal.show();
+
+                // reset form booking dan display
+                bookingForm.reset();
+                jumlahMalamDisplay.value = "";
+                totalHargaDisplay.value = "";
+              } else {
+                alert("Gagal booking: " + data.message);
+              }
+            })
+            .catch((err) => console.error("Error fetch booking:", err));
+        });
+
+        // ===== SUBMIT UPLOAD BUKTI =====
+        const uploadForm = document.getElementById("uploadForm");
+
+        uploadForm.addEventListener("submit", function (e) {
+          e.preventDefault();
+          const formData = new FormData(uploadForm);
+
+          fetch("upload_bukti.php", {
+            method: "POST",
+            body: formData,
+          })
+            .then((res) => res.json())
+            .then((data) => {
+              if (data.success) {
+                uploadModal.hide();
+                thanksModal.show();
+              } else {
+                alert("Gagal upload: " + data.message);
+              }
+            })
+            .catch((err) => console.error("Error fetch upload:", err));
+        });
+      });
+    </script>
+    <script>
+      document
+        .getElementById("thanksOkBtn")
+        .addEventListener("click", function () {
+          window.location.href = "index.html"; // ganti dengan halaman home kamu
+        });
+    </script>
+
+    <!-- Font Awesome CDN -->
+    <script
+      src="https://kit.fontawesome.com/a076d05399.js"
+      crossorigin="anonymous"
+    ></script>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+      crossorigin="anonymous"
+    ></script>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+      integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.min.js"
+      integrity="sha384-7qAoOXltbVP82dhxHAUje59V5r2YsVfBafyUDxEdApLPmcdhBPg1DKg1ERo0BZlK"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
